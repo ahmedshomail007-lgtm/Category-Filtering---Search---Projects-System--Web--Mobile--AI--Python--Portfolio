@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Treasurer | Project Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1 class="logo">The <span class="accent">Treasurer</span></h1>
+            <div class="controls">
+                <input type="text" id="searchInput" placeholder="Search projects...">
+                <div class="filter-group" id="filterButtons">
+                    <button class="filter-btn active" data-category="All">All</button>
+                    <button class="filter-btn" data-category="Web">Web Design</button>
+                    <button class="filter-btn" data-category="Mobile">Mobile Apps</button>
+                    <button class="filter-btn" data-category="AI">AI Projects</button>
+                    <button class="filter-btn" data-category="Python">Python Tools</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div id="projectGrid" class="project-grid">
+            <!-- JavaScript Injects Cards Here -->
+        </div>
+    </main>
+
+    <!-- Project Details Modal -->
+    <div id="projectModal" class="modal-overlay hidden">
+        <div class="modal-card">
+            <button id="closeModal" class="close-x">&times;</button>
+            <div class="modal-body">
+                <img id="modalImg" src="" alt="Project Image">
+                <div class="modal-info">
+                    <span id="modalCategory" class="category-tag">Category</span>
+                    <h2 id="modalTitle">Project Title</h2>
+                    <p id="modalDesc">Project description text.</p>
+                    <div class="modal-actions">
+                        <button class="main-btn">Launch Project</button>
+                        <button class="secondary-btn" id="closeBtn">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+[
+  { "id": 1, "title": "NexGen E-Commerce", "category": "Web", "description": "Full-stack React storefront with headless CMS integration.", "image_url": "https://images.unsplash.com/photo-1557821552-17105176677c?w=400", "tags": ["React", "Stripe"], "project_link": "https://github.com" },
+  { "id": 2, "title": "Vision AI Recognizer", "category": "AI", "description": "Real-time object detection using TensorFlow.", "image_url": "https://images.unsplash.com/photo-1507146426996-ef05306b995a?w=400", "tags": ["AI", "Python"], "project_link": "https://github.com" },
+  { "id": 3, "title": "Social Connect App", "category": "Mobile", "description": "Full-featured social networking app prototype.", "image_url": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=400", "tags": ["Mobile", "React Native"], "project_link": "https://github.com" },
+  { "id": 4, "title": "Auto-Scraper Pro", "category": "Python", "description": "High-volume web scraping and data mining tool.", "image_url": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=400", "tags": ["Python", "Selenium"], "project_link": "https://github.com" }
+]
